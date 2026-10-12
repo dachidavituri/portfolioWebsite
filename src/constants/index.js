@@ -64,7 +64,7 @@ export const navLinks = [
   {
     id: "donwload-cv",
     title: "Donwload CV",
-    href: "/Dachi Davituri Frontend Developer CV.pdf",
+    href: "/Dachi Davituri Resume.pdf",
     icon: donwload,
     donwload: true,
   },

@@ -31,7 +31,6 @@ import {
   githubProject,
   tipCalculator,
   linkedin,
-  donwload,
   geoSportify,
   typing,
 } from "../assets";
@@ -60,13 +59,6 @@ export const navLinks = [
     title: "LinkedIn",
     href: "https://www.linkedin.com/in/dachi-davituri/",
     icon: linkedin,
-  },
-  {
-    id: "donwload-cv",
-    title: "Donwload CV",
-    href: "/Dachi Davituri Resume.pdf",
-    icon: donwload,
-    donwload: true,
   },
 ];
 

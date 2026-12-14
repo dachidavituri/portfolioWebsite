@@ -33,6 +33,8 @@ import {
   linkedin,
   geoSportify,
   typing,
+  python,
+  customerPrediction,
 } from "../assets";
 
 export const navLinks = [
@@ -133,12 +135,12 @@ const technologies = [
     icon: git,
   },
   {
-    name: "figma",
-    icon: figma,
-  },
-  {
     name: "docker",
     icon: docker,
+  },
+  {
+    name: "python",
+    icon: python,
   },
 ];
 
@@ -197,6 +199,37 @@ const experiences = [
 ];
 
 const projects = [
+  {
+    name: "Customer Purchase Prediction",
+    description:
+      "A Machine Learning application that predicts whether a customer is likely to make a purchase based on customer data. Built with Scikit-Learn for model training, MLflow for experiment tracking, and FastAPI for serving predictions through a REST API with interactive Swagger documentation.",
+    tags: [
+      {
+        name: "Python",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Machine Learning",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Scikit-Learn",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "MLflow",
+        color: "orange-text-gradient",
+      },
+      {
+        name: "FastAPI",
+        color: "text-text-gradient",
+      },
+    ],
+    image: customerPrediction,
+    live_link: "#",
+    source_code_link:
+      "https://github.com/dachidavituri/customer_purchase_prediction",
+  },
   {
     name: "The Wild Oasis",
     description:

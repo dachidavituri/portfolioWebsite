@@ -148,7 +148,7 @@ const experiences = [
     company_name: "GEOsportify",
     icon: geoSportify,
     iconBg: "#E6DEDD",
-    date: "Sep 2025 - Present",
+    date: "Dec 2025 - Present",
     points: [
       "Developed responsive and user-friendly web interfaces using React, TypeScript, and Tailwind CSS.",
       "Built reusable components and custom hooks to improve code maintainability and performance.",
